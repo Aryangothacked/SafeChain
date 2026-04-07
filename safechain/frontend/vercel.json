@@ -1,8 +1,8 @@
 {
   "rewrites": [
     {
-      "source": "/api/(.*)",
-      "destination": "https://safechain-i3dt.onrender.com/api/$1"
+      "source": "/api/:path*",
+      "destination": "https://safechain-1.onrender.com/api/:path*"
     },
     {
       "source": "/(.*)",
