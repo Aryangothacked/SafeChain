@@ -1,0 +1,42 @@
+Deploying Smart Contracts to Sepolia...
+Deploying from account: 0xBB6a9903E38C3C4dC3fB04812FE227fA701636ea
+AuthorityRegistry deployed to: 0x0959BEe1E8afF782dcE1758e0B15a58eBd85732A
+POCSOReporter deployed to: 0x62643fFdBBbaCC2D0b19C90b067113936B7Cc5D8
+node.exe : Deployment 
+failed: Error: incorrect 
+number of arguments to 
+constructor
+At line:1 char:1
++ & "C:\Program 
+Files\nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo        
+      : NotSpecified: (D  
+  eployment fail... to    
+ constructor:String) [    
+], RemoteException
+    + FullyQualifiedError 
+   Id : NativeCommandErr  
+  or
+ 
+    at ContractFactory.get
+DeployTransaction (C:\hack
+athons\Craftathon\safechai
+n\backend\blockchain\node_
+modules\ethers\src.ts\cont
+ract\factory.ts:87:19)
+    at 
+ContractFactory.deploy (C:
+\hackathons\Craftathon\saf
+echain\backend\blockchain\
+node_modules\ethers\src.ts
+\contract\factory.ts:105:3
+1)
+    at main (file:///C:/ha
+ckathons/Craftathon/safech
+ain/backend/blockchain/scr
+ipts/deploy.js:29:41)

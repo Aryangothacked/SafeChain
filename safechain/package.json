@@ -1,0 +1,17 @@
+{
+  "name": "safechain",
+  "version": "1.0.0",
+  "scripts": {
+    "dev:chain": "cd backend/blockchain && npx hardhat node",
+    "dev:deploy": "cd backend/blockchain && npx hardhat run scripts/deploy.js --network localhost",
+    "dev:seed": "cd backend/blockchain && npx hardhat run scripts/seed.js --network localhost",
+    "dev:api": "cd backend/api && node server.js",
+    "dev:ai": "cd backend/ai_service && uvicorn main:app --reload --port 8000",
+    "dev:frontend": "cd frontend && npm run dev",
+    "install:all": "cd frontend && npm install && cd ../backend/api && npm install && cd ../blockchain && npm install",
+    "start": "concurrently \"npm run dev:chain\" \"npm run dev:api\" \"npm run dev:frontend\""
+  },
+  "dependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

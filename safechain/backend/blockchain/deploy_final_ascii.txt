@@ -1,0 +1,11 @@
+Resuming Smart Contract deployment to Sepolia...
+Deploying from account: 0xBB6a9903E38C3C4dC3fB04812FE227fA701636ea
+Using existing AuthorityRegistry at: 0x0959BEe1E8afF782dcE1758e0B15a58eBd85732A
+Using existing POCSOReporter at: 0x62643fFdBBbaCC2D0b19C90b067113936B7Cc5D8
+CaseManager deployed to: 0x220F8Db3a98B582Db118e292b99EB0a2bf29c12E
+
+==================================
+???? Remaining contracts deployed successfully!
+Registry:  0x0959BEe1E8afF782dcE1758e0B15a58eBd85732A
+Reporter:  0x62643fFdBBbaCC2D0b19C90b067113936B7Cc5D8
+CaseManager:  0x220F8Db3a98B582Db118e292b99EB0a2bf29c12E
